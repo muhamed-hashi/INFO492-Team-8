@@ -1,10 +1,12 @@
-# Practitioner Interviews
+# Practitioner Interviews and Stakeholder Tests
 
-This folder contains transcripts of interviews with construction practitioners, used for our Mid-quarter Analysis.
+Transcripts and results from our work with construction practitioners.
 
-| File | Role | Format |
+| File | What | Format |
 |---|---|---|
-| Kevin_Chen_GC-assistant-PM.md | Assistant project manager at a small general contractor in St. Louis | Recorded interview, in Chinese and English, translated into English by the team |
+| Kevin_Chen_GC-assistant-PM.md, GC interview transcript with Kevin Chen.pdf | Interview with an assistant project manager at a small general contractor in St. Louis (October 2026) | Recorded interview, in Chinese and English, translated into English by the team |
+| [../demo3/Team 8 – Demo 3 Timed Review Test Results.pdf](../demo3/) | Demo 3 timed review test: two GC reviewers (Kevin Chen and a colleague), 10 drafts with and without the AI step | Results table and notes |
+| [../INFO492 team8 Demo4/stakeholder_test/](../INFO492%20team8%20Demo4/stakeholder_test/README.md) | Demo 4 live system test (November 18, 2026): Kevin judged the GC check on 7 rough RFIs | Transcript (Chinese), English translation, per-RFI summary |
 
-- Each interviewee agreed to the recording and to sharing the transcript.
+- Each interviewee agreed to the recording and to its use in our class; the video recording is kept in the team's shared drive, not on GitHub.
 - Company names and details the interviewee asked us not to share are removed.

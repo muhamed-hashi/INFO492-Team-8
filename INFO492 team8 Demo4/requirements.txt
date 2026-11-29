@@ -3,3 +3,7 @@
 # (agents.py and closeout.py use it through core.gemini_json).
 # Optional, only to rebuild data/addendum_drawing_lists.json from the addendum PDFs:
 #   pdftotext (poppler-utils), used by scripts/extract_drawing_lists.py
+# Optional, only to re-parse the public GWA RFI PDF (scripts/parse_gwa.py):
+#   pip install pdfplumber pytesseract   (plus the tesseract program)
+# Optional, only to build the stakeholder review workbook (scripts/make_review_sheet.py, import_review.py):
+#   pip install openpyxl
