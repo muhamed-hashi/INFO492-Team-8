@@ -15,10 +15,9 @@ Paper: [Did Our Thesis Hold? (Google Doc)](https://docs.google.com/document/d/1e
 *Later revision (after Demo 3), reported as a finding, not as the thesis we test:* we added "and reduce follow-up
 rounds to the subcontractor" and "from submission through close-out". Demo 4 did not support the follow-up part.
 
-**Website:** https://muhamed-hashi.github.io/INFO492-Team-8/ (GitHub Pages, `index.html`)
+**Website (project overview):** https://muhamed-hashi.github.io/INFO492-Team-8/ (GitHub Pages, `index.html` · [Demo 5 section](index.html#demo5))
 
-**Final demo (Demo 5, the culminating system), live:** https://info492-team-8.onrender.com — one app with the
-Demo 3 RFI flow (sub drafts with AI, GC reviews) and Demo 4 close-out. Hosting details: [Hosted system](#hosted-system).
+**Final demo (Demo 5, the culminating system), live:** https://info492-team-8.onrender.com — Demos 1–4 integrated in one app (draft through close-out). Hosting: [Hosted system](#hosted-system).
 
 ## Table of contents
 
@@ -30,7 +29,7 @@ Demo 3 RFI flow (sub drafts with AI, GC reviews) and Demo 4 close-out. Hosting d
 | Demo 3: rough RFI drafts (R01–R10) and stakeholder timed review test | [`demo3/`](demo3/) |
 | Demo 4 (Protect): RFI close-out, answer check, second real data set | [`INFO492 team8 Demo4/`](INFO492%20team8%20Demo4/) |
 | Demo 4 stakeholder test (Nov 18): transcript, translation, per-RFI calls | [`INFO492 team8 Demo4/stakeholder_test/`](INFO492%20team8%20Demo4/stakeholder_test/) |
-| Demo 5: final demo and hosted system | [Demo 5](#demo-5-final-demo) · [Hosted system](#hosted-system) |
+| Demo 5: final demo and hosted system | [Demo 5](#demo-5-final-demo) · [live app](https://info492-team-8.onrender.com) · [`index.html#demo5`](index.html#demo5) · [Hosted system](#hosted-system) |
 | Final analysis: evidence matrix and verdict | [Final analysis](#final-analysis) |
 | Week 2 thesis document | [`docs/week2_thesis.md`](docs/week2_thesis.md) |
 | Stakeholder interview and test transcripts | [`interviews/`](interviews/) |

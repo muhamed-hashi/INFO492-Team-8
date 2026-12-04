@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Team 8 · AI-Checked RFIs</title>
-<meta name="description" content="INFO 492 C Team 8 — Thesis and Coordination Posture Design: an AI review step for subcontractor RFIs.">
+<meta name="description" content="INFO 492 C Team 8 — Demo 5 (final): the culminating RFI Exchange system with an AI review step for subcontractor RFIs.">
 <style>
   :root {
     --bg: #f7f6f2;
@@ -140,6 +140,7 @@
     <a class="link" href="#demo2">Demo 2</a>
     <a class="link" href="#demo3">Demo 3</a>
     <a class="link" href="#demo4">Demo 4</a>
+    <a class="link" href="#demo5">Demo 5 (final)</a>
     <a class="link" href="#dataset">Dataset</a>
     <a class="link" href="#limitations">Limitations</a>
     <a class="link" href="#references">References</a>
@@ -152,8 +153,8 @@
     <h1>Better RFIs before they reach the GC: <span>an AI review step</span> for subcontractors</h1>
     <p class="lede">Thesis + Coordination Posture Design. We propose adding an AI check to an existing RFI form that catches missing details, unclear questions, and document references before the RFI is sent to the general contractor.</p>
     <p style="margin-top:20px">
-      <a class="btn" href="https://info492-team-8.onrender.com" target="_blank" rel="noopener">Open Demo 4 (live app) →</a>
-      <a class="btn ghost" href="#demo4">What Demo 4 adds</a>
+      <a class="btn" href="https://info492-team-8.onrender.com" target="_blank" rel="noopener">Open Demo 5 — final live app →</a>
+      <a class="btn ghost" href="#demo5">The culminating system</a>
     </p>
     <div class="stat-row">
       <div class="stat"><b>≥ 25%</b><small>Target reduction in median GC first-review time</small></div>
@@ -289,8 +290,9 @@
     <div class="grid-2" style="margin-bottom:24px">
       <div class="card"><strong>1. Finding missing details</strong><span class="badge">Built</span><br><span class="note">Can the agent spot what the RFI leaves out? <a href="#demo1">See the demo →</a></span></div>
       <div class="card"><strong>2. Checking references</strong><span class="badge">Built</span><br><span class="note">Code looks up sheet numbers in a 206-sheet index; AI checks titles for fit. <a href="#demo2">See the demo →</a></span></div>
-      <div class="card"><strong>3. RFI exchange (live)</strong><span class="badge">Built</span><br><span class="note">Rough site messages → draft agent → GC check → design queue. <a href="#demo3">See the demo →</a></span></div>
+      <div class="card"><strong>3. RFI exchange</strong><span class="badge">Built</span><br><span class="note">Rough site messages → draft agent → GC check → design queue. <a href="#demo3">See the demo →</a></span></div>
       <div class="card"><strong>4. RFI close-out (Protect)</strong><span class="badge">Built</span><br><span class="note">Before closing, verify drawing changes the answer promised were actually issued. <a href="#demo4">See the demo →</a></span></div>
+      <div class="card"><strong>5. Culminating system (live)</strong><span class="badge">Final demo</span><br><span class="note">Demos 1–4 together in one hosted app: draft through close-out. <a href="#demo5">Open the final demo →</a></span></div>
     </div>
 
     <h3>Method</h3>
@@ -416,7 +418,7 @@
 <section id="demo3">
   <div class="wrap">
     <h2>Demo 3: RFI exchange</h2>
-    <p class="sub">Subcontractor, GC, and design team on one workflow — now included in the live Demo 4 app below.</p>
+    <p class="sub">Subcontractor, GC, and design team on one workflow — included in the final Demo 5 live app below.</p>
     <div class="card">
       <p>A foreman’s rough site note becomes a structured RFI (<strong>draft agent</strong> + code sheet lookup). The foreman approves before the GC sees it. <strong>Check agent</strong> and <strong>watch agent</strong> flag missing context and revised drawings; agents suggest only — each role signs in and decides. Same code + AI split as Demo 2 for sheet numbers.</p>
       <a class="btn ghost" href="https://github.com/muhamed-hashi/INFO492-Team-8/tree/main/INFO492%20team8%20Demo3" target="_blank" rel="noopener">Frozen Demo 3 source</a>
@@ -426,15 +428,27 @@
 
 <section id="demo4">
   <div class="wrap">
-    <h2>Demo 4: RFI close-out (live)</h2>
-    <p class="sub">Everything in Demo 3, plus close-out on Render — real Dett drawing lists for answered RFIs.</p>
+    <h2>Demo 4: RFI close-out (Protect)</h2>
+    <p class="sub">Close-out agents and evaluation on real Dett drawing lists — now part of the final Demo 5 system on Render.</p>
     <div class="card">
       <p>When an architect’s answer says a sheet was <strong>revised in an addendum</strong>, that is a commitment. Before the PM closes the RFI, the <strong>close-out agent</strong> checks those sheets against the actual drawing list on that addendum (code lookup + AI commitments with quoted evidence). Recommendations: OK to close, hold, keep open for IFC, or check. Closing against advice requires a written override.</p>
-      <p>Sign in as <strong>Project Manager</strong> (PIN <strong>3333</strong>) → <strong>Close-out</strong> tab to walk the 108 real Dett answered RFIs. Foreman / GC / architect flows and PINs are unchanged from Demo 3.</p>
-      <a class="btn" href="https://info492-team-8.onrender.com" target="_blank" rel="noopener">Open live app →</a>
+      <a class="btn ghost" href="https://github.com/muhamed-hashi/INFO492-Team-8/tree/main/INFO492%20team8%20Demo4" target="_blank" rel="noopener">Demo 4 source &amp; evals</a>
+      <a class="btn ghost" href="#demo5">Try it in Demo 5 (live) →</a>
+    </div>
+  </div>
+</section>
+
+<section id="demo5">
+  <div class="wrap">
+    <h2>Demo 5: Final demo — the culminating system <span class="badge">Live</span></h2>
+    <p class="sub">One hosted app that carries an RFI from a rough site message through GC check, architect answer, and close-out — the quarter’s integrated proof of concept (Demos 1–4 together).</p>
+    <div class="card">
+      <p><strong>Draft</strong> (Demo 1 &amp; 3): missing details and sheet references before the GC sees the RFI. <strong>Check</strong> (Demo 2 &amp; 3): code + AI on drawing numbers and revision alerts. <strong>Exchange</strong> (Demo 3): subcontractor, GC, and design team on one workflow with one agent per party. <strong>Close-out</strong> (Demo 4): verify drawing commitments before the PM closes an answered RFI.</p>
+      <p>Sign in as <strong>Project Manager</strong> (PIN <strong>3333</strong>) → <strong>Close-out</strong> tab to walk the 108 real Dett answered RFIs. Foreman, GC, and architect flows use the same PINs as in class demos.</p>
+      <a class="btn" href="https://info492-team-8.onrender.com" target="_blank" rel="noopener">Open Demo 5 (live app) →</a>
       <a class="btn ghost" href="https://info492-team-8.onrender.com/health" target="_blank" rel="noopener">Health check</a>
       <a class="btn ghost" href="https://github.com/muhamed-hashi/INFO492-Team-8/tree/main/INFO492%20team8%20Demo4" target="_blank" rel="noopener">Source code</a>
-      <p class="note" style="margin-top:12px">After deploy, health should report <code>team8-demo4</code>. Free tier may sleep when idle; first load can take up to a minute.</p>
+      <p class="note" style="margin-top:12px">This site documents the project; the <strong>live demo</strong> is Demo 5 on Render. After deploy, health should report <code>team8-demo4</code>. Free tier may sleep when idle; first load can take up to a minute.</p>
     </div>
   </div>
 </section>

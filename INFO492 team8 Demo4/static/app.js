@@ -102,9 +102,9 @@ function landing() {
   ];
   $('#main').innerHTML = `<section class="landing">
     <div class="hero">
-      <div class="eyebrow">Team 8 · INFO 492 · Demo 4</div>
+      <div class="eyebrow">Team 8 · INFO 492 · Demo 5 · Final demo · Culminating system</div>
       <h1>RFI Exchange</h1>
-      <p class="lead">One RFI, three parties, one agent each. The agents read, check and cite their evidence; at every step a person decides.</p>
+      <p class="lead">Demos 1–4 in one app: draft, reference check, multi-party exchange, and close-out. One RFI, three parties, one agent each — agents read, check and cite evidence; at every step a person decides.</p>
       <button type="button" class="primary" id="enter">Sign in by role →</button>
     </div>
     <div class="flow">${steps.map(([who, what, txt], i) => `<div class="card"><span class="num">${i + 1}</span>
